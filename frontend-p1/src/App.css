@@ -1,0 +1,696 @@
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #09090F;
+    --navy: #11111B;
+    --card: #15151F;
+    --card-hover: #1B1A29;
+
+    --blue: #9875FF;
+    --violet: #B69AFF;
+    --red: #F078A5;
+
+    --white: #FFFFFF;
+    --text: #F1EEFA;
+    --muted: #9290A3;
+    --border: #292735;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+}
+
+.mainpage {
+    min-height: 100vh;
+    width: 100%;
+    background: var(--background);
+}
+
+
+/* =========================================
+   2. NAVBAR
+========================================= */
+
+.navbar {
+    height: 85px;
+    padding: 0 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(9, 9, 15, 0.96);
+    color: white;
+
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand-logo {
+    width: 52px;
+    height: 52px;
+
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #A78BFA, #7048E8);
+    color: white;
+
+    display: grid;
+    place-items: center;
+
+    font-size: 19px;
+    font-weight: 800;
+
+    box-shadow: 0 4px 20px rgba(146, 112, 255, 0.2);
+}
+
+.brand h2 {
+    font-size: 21px;
+    color: #F5F1FF;
+}
+
+.brand p {
+    font-size: 13px;
+    margin-top: 4px;
+    color: var(--muted);
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    font-size: 15px;
+    color: #B8B3C9;
+}
+
+.nav-links span {
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.nav-links span:hover {
+    color: var(--violet);
+}
+
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
+
+.hero {
+    padding: 75px 5% 65px;
+
+    background:
+        radial-gradient(
+            ellipse at 85% 25%,
+            rgba(130, 87, 255, 0.16),
+            transparent 40%
+        ),
+        linear-gradient(110deg, #0B0A12, #11101C);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.2;
+
+    font-weight: 800;
+    color: #F8F6FF;
+
+    letter-spacing: -1.8px;
+}
+
+.hero h1 span {
+    display: block;
+
+    background: linear-gradient(
+        90deg,
+        #A78BFA,
+        #C4A5FF,
+        #E0B5F5
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero h2 {
+    margin-top: 20px;
+    font-size: 23px;
+
+    color: #C19EFF;
+    font-weight: 600;
+}
+
+.hero p {
+    margin-top: 15px;
+
+    font-size: 17px;
+    color: #9692A9;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   4. SEARCH SECTION
+========================================= */
+
+.input-section {
+    width: 92%;
+    max-width: 1450px;
+
+    margin: 35px auto;
+    padding: 35px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+
+    background: linear-gradient(
+        145deg,
+        #191824,
+        #12121B
+    );
+
+    border: 1px solid #302B43;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+.input-section > h2 {
+    font-size: 24px;
+    color: #EDE7FF;
+}
+
+.search-bar {
+    width: 100%;
+    height: 52px;
+}
+
+#course-input {
+    width: 100%;
+    height: 100%;
+
+    padding: 0 18px;
+
+    background: #0D0C15;
+    color: white;
+
+    border: 1px solid #373248;
+    border-radius: 10px;
+
+    font-size: 16px;
+    outline: none;
+
+    transition: 0.25s;
+}
+
+#course-input::placeholder {
+    color: #777389;
+}
+
+#course-input:focus {
+    border-color: var(--blue);
+
+    box-shadow:
+        0 0 0 3px rgba(146, 112, 255, 0.12),
+        0 0 18px rgba(146, 112, 255, 0.08);
+}
+
+
+/* =========================================
+   5. CHECKBOXES
+========================================= */
+
+.checkboxes {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.checkboxes h3 {
+    font-size: 16px;
+    color: #D9D2EB;
+}
+
+.classtest,
+.midsem,
+.endsem {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.checkboxes input {
+    width: 17px;
+    height: 17px;
+
+    accent-color: var(--blue);
+    cursor: pointer;
+}
+
+.checkboxes label,
+.checkboxes h3 {
+    cursor: pointer;
+    color: #D9D2EB;
+    font-size: 15px;
+}
+
+
+/* =========================================
+   6. SEARCH BUTTONS
+========================================= */
+
+.search-btns {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-1,
+.btn-2 {
+    height: 48px;
+    padding: 0 27px;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn-1 {
+    background: linear-gradient(
+        120deg,
+        #8057F5,
+        #A078FF
+    );
+
+    color: white;
+
+    box-shadow: 0 5px 18px rgba(128, 87, 245, 0.25);
+}
+
+.btn-1:hover {
+    background: linear-gradient(
+        120deg,
+        #7044E8,
+        #9165F5
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 25px rgba(128, 87, 245, 0.35);
+}
+
+.btn-2 {
+    background: #272337;
+    color: #D5C6FF;
+
+    border: 1px solid #42365D;
+}
+
+.btn-2:hover {
+    background: #352A4D;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   7. STATISTICS
+========================================= */
+
+.stats {
+    width: 92%;
+    margin: 35px auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.stat-card {
+    padding: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background: linear-gradient(
+        145deg,
+        #191824,
+        #12121B
+    );
+
+    border: 1px solid #302B43;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+    transition: 0.25s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #8563E8;
+
+    box-shadow: 0 10px 30px rgba(128, 87, 245, 0.12);
+}
+
+.stat-card h2 {
+    width: 52px;
+    height: 52px;
+
+    border-radius: 12px;
+
+    display: grid;
+    place-items: center;
+
+    background: #29213F;
+    color: #B69AFF;
+}
+
+.stat-card h3 {
+    font-size: 17px;
+    color: #EEE9FF;
+}
+
+.stat-card p {
+    margin-top: 6px;
+
+    font-size: 14px;
+    color: var(--muted);
+}
+
+
+/* =========================================
+   8. RESULTS SECTION
+========================================= */
+
+.output-section {
+    width: 92%;
+    margin: 45px auto;
+    padding-bottom: 45px;
+}
+
+.output-section-1 {
+    width: 100%;
+}
+
+.results-heading {
+    margin-bottom: 25px;
+}
+
+.results-heading h2 {
+    font-size: 28px;
+    color: #F1EDFF;
+    font-weight: 750;
+}
+
+.results-heading p {
+    margin-top: 8px;
+    color: var(--muted);
+}
+
+.results-heading h2::after {
+    content: "";
+
+    display: block;
+
+    width: 55px;
+    height: 4px;
+
+    margin-top: 10px;
+
+    background: linear-gradient(
+        90deg,
+        #9270FF,
+        #D8B4FE
+    );
+
+    border-radius: 5px;
+}
+
+
+/* =========================================
+   9. SORTING
+========================================= */
+
+.sort-btns {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.year-sort,
+.relevence-sort,
+.asce-dece-sort {
+    width: 220px;
+}
+
+.sort-btns select {
+    width: 100%;
+    height: 46px;
+
+    padding: 0 13px;
+
+    background: #171622;
+    color: #E9E2FF;
+
+    border: 1px solid #343047;
+    border-radius: 9px;
+
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+
+    transition: 0.2s;
+}
+
+.sort-btns select:hover,
+.sort-btns select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(146, 112, 255, 0.08);
+}
+
+
+/* =========================================
+   10. PDF CARDS
+========================================= */
+
+.pdfs-box {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+
+    width: 100%;
+}
+
+.result-boxes {
+    width: 100%;
+    min-height: 95px;
+
+    padding: 20px 24px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: linear-gradient(
+        120deg,
+        #191824,
+        #12121B
+    );
+
+    border: 1px solid #302B43;
+    border-radius: 13px;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+
+    transition: all 0.25s ease;
+}
+
+.result-boxes:hover {
+    transform: translateY(-3px);
+
+    border-color: #8563E8;
+
+    background: linear-gradient(
+        120deg,
+        #1D1B2B,
+        #171521
+    );
+
+    box-shadow: 0 8px 28px rgba(128, 87, 245, 0.13);
+}
+
+.pdf-name {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pdf-name h3 {
+    color: #F1EDFF;
+    font-size: 17px;
+    font-weight: 650;
+}
+
+.pdf-details {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.pdf-details span {
+    padding: 5px 12px;
+
+    background: #29213F;
+    color: #C4ADFF;
+
+    border: 1px solid #45366B;
+    border-radius: 20px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   11. PDF ACTION BUTTONS
+========================================= */
+
+.open-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.open-btn button {
+    width: 44px;
+    height: 44px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #8057F5,
+        #A078FF
+    );
+
+    color: white;
+
+    font-size: 20px;
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.open-btn button:hover {
+    background: #6241C5;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 18px rgba(128, 87, 245, 0.3);
+}
+
+.open-btn button:active {
+    transform: scale(0.95);
+}
+
+
+/* =========================================
+   12. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding: 50px 5%;
+    }
+
+    .input-section {
+        width: 92%;
+        padding: 22px;
+    }
+
+    .checkboxes {
+        gap: 15px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .sort-btns {
+        flex-direction: column;
+    }
+
+    .year-sort,
+    .relevence-sort,
+    .asce-dece-sort {
+        width: 100%;
+    }
+
+    .result-boxes {
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .pdf-name h3 {
+        font-size: 14px;
+    }
+
+    .pdf-details {
+        flex-wrap: wrap;
+    }
+
+    .open-btn button {
+        width: 37px;
+        height: 37px;
+        font-size: 17px;
+    }
+
+    .search-btns {
+        flex-wrap: wrap;
+    }
+}
